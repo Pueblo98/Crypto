@@ -15,6 +15,7 @@
 \usepackage{textcomp}
 \usepackage[a4paper,margin=2.5cm]{geometry}
 \usepackage{microtype}
+\usepackage{ragged2e}
 \usepackage{setspace}
 \usepackage{amsmath}
 \usepackage{graphicx}
@@ -23,23 +24,55 @@
 \usepackage{tabularx}
 \usepackage[font=small,labelfont=bf]{caption}
 \usepackage{enumitem}
-\usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
+
+% URL line breaks (the approach biblatex uses): break freely after / . - _ ? & = #,
+% inside a word only as a last resort, and never inside "https://" (treating ":"
+% as an opening symbol also blocks a break after the first "/"). APA 7 allows a
+% break after the double slash.
+\makeatletter
+\def\UrlBigBreaks{}
+\def\UrlBreaks{\do\/\do\.\do\-\do\_\do\?\do\&\do\=\do\#}
+\def\UrlNoBreaks{\do\(\do\[\do\{\do\<\do\:}
+\begingroup
+  \def\do#1{\g@addto@macro\UrlSpecials{\do#1{\mathchar`#1\penalty9000\relax}}}
+  \do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m
+  \do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z
+  \do\A\do\B\do\C\do\D\do\E\do\F\do\G\do\H\do\I\do\J\do\K\do\L\do\M
+  \do\N\do\O\do\P\do\Q\do\R\do\S\do\T\do\U\do\V\do\W\do\X\do\Y\do\Z
+  \do\0\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9
+\endgroup
+\makeatother
 
 \graphicspath{{../figures/}{figures/}}
 % Stacked table header cell: \hd{line one\\line two}, right-aligned by default.
 \newcommand{\hd}[2][r]{\begin{tabular}[b]{@{}#1@{}}#2\end{tabular}}
 \setstretch{1.15}
 \setlist{itemsep=0.2em, topsep=0.4em}
+% Lets TeX loosen a line slightly instead of letting it run into the margin.
+\setlength{\emergencystretch}{2em}
+% Ragged text (references, code paths) may fall well short of the margin, so a
+% long URL moves to the next line instead of breaking inside a word.
+\setlength{\RaggedRightRightskip}{0pt plus 20em}
+% Pages that hold only figures start at the top instead of being centred.
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{2.5em plus 1em}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
 
 \hypersetup{
   pdftitle={Who Earns When an AI Agent Gets a Wallet?},
-  pdfsubject={Research paper, Blockchain and Cryptocurrency, IE University}
+  pdfsubject={Research paper, Blockchain and Cryptocurrency, IE University},
+  bookmarksnumbered=true
 }
 
 \begin{document}
 
 % ---------------------------------------------------------------- title page
+% The title page is unnumbered, so it gets no page anchor; otherwise it and
+% the abstract page would both claim the PDF destination "page 1".
+\hypersetup{pageanchor=false}
 \begin{titlepage}
   \centering
   \vspace*{3cm}
@@ -59,8 +92,10 @@
   {\small Word count: 2,862 (abstract to conclusion, including tables and figure
   captions; excluding the title page, references and appendices)\par}
 \end{titlepage}
+\hypersetup{pageanchor=true}
 
 % ------------------------------------------------------------------ abstract
+\pdfbookmark[1]{Abstract}{abstract}
 \begin{abstract}
 AI agents can now hold stablecoin wallets and pay for single API calls. We ask
 who earns from those payments and whether the gains flow to people who are
@@ -230,8 +265,8 @@ archives in the pinned x402-census release (savecharlie, 2026). Each covers
 about 24 hours, ending on 23 August, 4 September and 25 September 2026. The
 sampler selected 140, 180 and 150 blocks from a 43,200-block window. It extracted
 direct calls to native USDC on Base (Circle, n.d.) using
-\texttt{transferWith\allowbreak Authorization} or
-\texttt{receiveWith\allowbreak Authorization}, then decoded the payer, payee and
+\texttt{transferWithAuthorization} or
+\texttt{receiveWithAuthorization}, then decoded the payer, payee and
 amount from calldata. The archives omit receipt status and Transfer logs. We
 therefore call each row an \emph{authorization call} and report requested, not
 settled, amounts.
@@ -485,10 +520,13 @@ progress, so its outcome remains open.
 
 % ------------------------------------------------------------ references
 \clearpage
+\pdfbookmark[1]{References}{references}
 \section*{References}
 
+% \RaggedRight (ragged2e) rather than \raggedright: short lines cost a little,
+% so a URL that must break does so late in the address, not right after "//".
 \begingroup
-\raggedright
+\RaggedRight
 \begin{list}{}{%
   \setlength{\leftmargin}{2em}%
   \setlength{\itemindent}{-2em}%
@@ -651,6 +689,9 @@ agent profit. Stakes are not bought, sold or revalued during the 30 days.
 
 \section{Data and code}\label{app:data}
 
+% Ragged right: file paths and commands cannot stretch, so justifying this
+% paragraph would leave wide gaps or split a file name.
+\RaggedRight
 All inputs were frozen on 8 December 2026, with SHA-256 digests in
 \nolinkurl{data/raw/SHA256SUMS}. Sources and a data dictionary are in
 \nolinkurl{data/SOURCES.md}. Running \texttt{python3 scripts/payments.py} and

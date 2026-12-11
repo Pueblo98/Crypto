@@ -113,7 +113,7 @@ def simulation_figures():
     for panel in [a,b]: panel.set_ylim(1.55,-.58)
     save(fig,'05-ownership-and-wealth')
     fig = canvas('The same agents can lose money', '30-day profit of all 100 agents. Whiskers cover the 5th to 95th percentile of 300 runs.',
-                 'Class simulation. Weak demand cuts daily requests from 160 to 40. Higher running cost raises variable cost from $0.015 to $0.035 per job.')
+                 'Class simulation. Weak demand cuts daily requests from 160 to 40. Higher running cost raises variable cost from \\$0.015 to \\$0.035 per job.')
     ax=axis(fig,[.25,.20,.67,.53]); ax.axvline(0,color=GRAY); ax.grid(axis='x',color=LIGHT); cases=['Base case','Weak demand','Higher running cost']
     for i, case in enumerate(cases):
         v,lo,hi=[stat('agent_profit',market=case,field=t) for t in ('mean','p05','p95')];col=TEAL if v>0 else COPPER
