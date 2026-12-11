@@ -17,6 +17,7 @@ In the base-case simulation, 100 agents earn **$44.30** over 30 model days. Exis
 | Present or change the slides | [Editable PowerPoint](presentation/agent-wallets.pptx) or [PDF](presentation/agent-wallets.pdf) |
 | Rehearse or prepare for questions | [Timed speaker script](docs/speaker-script.md) |
 | Understand the protocol, numbers, economics and limitations | [Research report](docs/research.md) |
+| Compile or submit the written paper | [LaTeX source](paper/research-paper.tex) (same text as the research report; figures are read from `figures/`) |
 | Reuse a figure or explain its axes | [Figure guide with all six PNG and SVG links](docs/figure-guide.md) |
 | Check the hashes, sample selection, units and bibliography | [Data sources and dictionary](data/SOURCES.md) |
 | Inspect individual records or compare scenarios | [On-chain call table](results/calls.csv), [payment results](results/payment_summary.csv), [simulation summary](results/simulation_summary.csv) |

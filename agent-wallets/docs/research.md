@@ -6,7 +6,7 @@
 
 **Group members:** *add names*
 
-**Submitted:** 13 December 2026 · **Word count:** 2,881 (abstract to conclusion, including tables and figure captions; excluding this title block, references and appendices)
+**Submitted:** 13 December 2026 · **Word count:** 2,862 (abstract to conclusion, including tables and figure captions; excluding this title block, references and appendices)
 
 ---
 
@@ -30,7 +30,7 @@ The topic combines two areas from the brief, AI agentic payments and the effect 
 
 **Wallet, key and token.** Whoever holds a private key controls the funds, which Session 5 called the essence of blockchain (Sánchez Smith, 2026b, slide 27). Agent wallets split that control. In Coinbase's design, signing keys sit outside the language model, and the owner sets per-session and per-transaction spending caps (Coinbase, n.d.). The money is USDC. It is a *token* issued by a smart contract, unlike the chain's native cryptocurrency, which pays network fees (Sánchez Smith, 2026d, slides 6–7). USDC is a fiat-collateralised stablecoin, so its stability depends on a third-party custodian of reserves (Sánchez Smith, 2026d, slide 15).
 
-**The x402 exchange.** When a client requests a paid resource, the server replies with HTTP `402 Payment Required`. A header names the accepted scheme, price, network and recipient. If the terms fit its budget, the client's wallet signs an authorization and the client retries with that payload. A facilitator verifies and settles the payment. The server then returns the resource with a settlement response (x402, n.d.). The HTTP response and the token transfer are separate records. A successful transfer says nothing about the quality of the answer.
+**The x402 exchange.** When a client requests a paid resource, the server replies with HTTP `402 Payment Required`. A header names the accepted scheme, price, network and recipient. If the terms fit its budget, the client's wallet signs an authorization and the client retries with that payload. A facilitator verifies and settles the payment. The server then returns the resource with a settlement response (x402, n.d.; Figure 1). The HTTP response and the token transfer are separate records. A successful transfer says nothing about the quality of the answer.
 
 ![Sequence diagram of the client, seller and facilitator exchanging a price, authorization and receipt.](../figures/01-x402-payment.png)
 
@@ -54,7 +54,7 @@ The topic combines two areas from the brief, AI agentic payments and the effect 
 
 ### 4.1 On-chain evidence
 
-**Receipt-linked purchases.** We recorded all five rows of vet402's "Latest settled transactions" table, timestamped 7 December 2026 at 12:02 UTC (vet402, 2026). Each row names a seller's endpoint and the Base transaction hash that the seller returned (Table 1). vet402 states that it re-read each transfer on-chain. We did not replay them ourselves. A monitoring service made these purchases deliberately to test the endpoints, so they establish feasibility, not what ordinary customers buy.
+**Receipt-linked purchases.** We recorded all five rows of vet402's "Latest settled transactions" table, timestamped 7 December 2026 at 12:02 UTC (vet402, 2026). Each row names a seller's endpoint and the Base transaction hash that the seller returned (Table 1). A monitoring service made these purchases deliberately to test the endpoints, so they establish feasibility, not what ordinary customers buy.
 
 *Table 1. Purchases displayed by the vet402 monitor*
 
@@ -68,7 +68,7 @@ The topic combines two areas from the brief, AI agentic payments and the effect 
 
 **Historical block samples.** We used all three transaction-level archives in the pinned x402-census release (savecharlie, 2026). Each covers about 24 hours, ending on 23 August, 4 September and 25 September 2026. The sampler selected 140, 180 and 150 blocks from a 43,200-block window. It extracted direct calls to native USDC on Base (Circle, n.d.) using `transferWithAuthorization` or `receiveWithAuthorization`, then decoded the payer, payee and amount from calldata. The archives omit receipt status and Transfer logs. We therefore call each row an *authorization call* and report requested, not settled, amounts.
 
-**Relayer filter.** We kept calls whose transaction sender matched one of 40 Base addresses that x402scan lists for the Coinbase facilitator (Merit Systems, 2026). This left 880 of 979 candidate calls, worth 30.168768 USDC requested. They came from 192 payer addresses, went to 71 payee addresses and were submitted by 20 relayers. The filter excludes other facilitators, and a listed relayer could serve other traffic. Appendix A gives the per-window counts.
+**Relayer filter.** We kept calls whose transaction sender matched one of 40 Base addresses that x402scan lists for the Coinbase facilitator (Merit Systems, 2026). This left 880 of 979 candidate calls, worth 30.168768 USDC requested. They came from 192 payer addresses, went to 71 payee addresses and were submitted by 20 relayers. Appendix A gives the per-window counts.
 
 ### 4.2 Simulated agent economy
 
@@ -80,7 +80,7 @@ $$
 \Pi_A = (p_A-c_A)Q_A - fNT,
 $$
 
-where $p_A$ is the price, $c_A$ the variable cost, $Q_A$ the number of completed agent jobs, $f$ the cost per agent-day, $N$ the number of agents and $T$ the number of days. Total surplus is owner profit plus manual providers' margin plus buyer surplus (valuation minus price). All prices and valuations are our assumptions, not estimates. Appendix B lists every parameter.
+where $p_A$ is the price, $c_A$ the variable cost, $Q_A$ the number of completed agent jobs, $f$ the cost per agent-day, $N$ the number of agents and $T$ the number of days. Total surplus is owner profit plus manual providers' margin plus buyer surplus (valuation minus price). Appendix B lists every parameter.
 
 ## 5. Results
 
@@ -120,7 +120,7 @@ The concentration figure is sensitive to the sample. Including the 99 unmatched 
 | Change in buyer surplus | **+$64.07** |
 | Change in total modelled surplus | **+$74.01** |
 
-Owners earn $44.30, about $0.44 per agent over 30 days. Manual providers lose $34.35 of margin, so combined producer income rises by only $9.95. Buyers gain the most, from lower prices on existing purchases and from newly affordable ones (Figure 4). Unlike Bindseil and Schaaf's Bitcoin case, total surplus rises because new output is created. Even so, more than three-quarters of agent profit is offset by what incumbent suppliers lose.
+Owners earn $44.30, about $0.44 per agent over 30 days (Table 2). Manual providers lose $34.35 of margin, so combined producer income rises by only $9.95. Buyers gain the most, from lower prices on existing purchases and from newly affordable ones (Figure 4). Unlike Bindseil and Schaaf's Bitcoin case, total surplus rises because new output is created. Even so, more than three-quarters of agent profit is offset by what incumbent suppliers lose.
 
 ![Modeled gains and losses for buyers, owners and manual providers.](../figures/04-income-and-surplus.png)
 
@@ -135,7 +135,7 @@ Owners earn $44.30, about $0.44 per agent over 30 days. Manual providers lose $3
 | One agent each | 10.01% | 52.63% | 51.66% |
 | Top ten own 70 agents | 70.01% | 52.63% | 53.03% |
 
-With one agent each, the top ten receive $4.43 in cash. Yet their wealth share falls, because the other 90 households gain more relative to what they had. With concentrated ownership they receive $31.01 of the same $44.30, and their wealth share rises (Figure 5). Demand and dispatch are identical in the two cases, so only ownership differs. Every agent is equally productive in the model, so profit follows ownership by construction. Real differences in skill, reputation or entry costs could strengthen or weaken that link.
+With one agent each, the top ten receive $4.43 in cash (Table 3). Yet their wealth share falls, because the other 90 households gain more relative to what they had. With concentrated ownership they receive $31.01 of the same $44.30, and their wealth share rises (Figure 5). Demand and dispatch are identical in the two cases, so only ownership differs. Every agent is equally productive in the model, so profit follows ownership by construction.
 
 ![Profit share and final wealth share for the initially richest ten households.](../figures/05-ownership-and-wealth.png)
 
@@ -159,18 +159,19 @@ At base prices each job contributes $0.025 toward standby costs of $1 a day for 
 
 ## 7. Limitations
 
-Our on-chain evidence records requested amounts. Settlement would require receipts and Transfer logs. An address is not an owner. One entity can control many addresses, and one pooled address can serve many sellers. The sample covers one facilitator's relayers, three windows of about 24 hours and direct calls only, and its windows are sampled at different rates. The five receipts are a monitor's test purchases, verified by vet402 rather than by us. No on-chain record shows whether a person or a model chose to buy. The model is a partial-equilibrium exercise with assumed prices and valuations. It holds quality fixed, gives every agent equal productivity, and ignores how displaced suppliers use their time. Its percentile ranges reflect simulation randomness only. Finally, we could not observe owners' prior wealth, so the ownership result is a mechanism, not a measurement.
+Our on-chain evidence records requested amounts. Settlement would require receipts and Transfer logs. An address is not an owner. One entity can control many addresses, and one pooled address can serve many sellers. The sample covers one facilitator's relayers, which may also carry other traffic, three windows of about 24 hours and direct calls only, and its windows are sampled at different rates. The five receipts are a monitor's test purchases, verified by vet402 rather than by us. No on-chain record shows whether a person or a model chose to buy. The model is a partial-equilibrium exercise with assumed prices and valuations. It holds quality fixed, gives every agent equal productivity, and ignores how displaced suppliers use their time. Its percentile ranges reflect simulation randomness only. Finally, we could not observe owners' prior wealth, so the ownership result is a mechanism, not a measurement.
 
 ## 8. Conclusion and recommendations
 
 The evidence establishes that software can pay for services at half-cent prices. It does not establish how much new commercial income results, nor how wealthy the recipients were. In our model, buyers gain the most, and agent owners earn a modest profit that mostly replaces suppliers' margins. That profit follows ownership. Our answer is therefore conditional. An AI agent's wallet enriches whoever owns the agent. Whether that means the already wealthy depends on how ownership is distributed, not on the payment technology.
 
-We make four recommendations:
+We make three recommendations:
 
 1. **Researchers** measuring agent commerce should report settled transfers and exclude self-payments and internal flows. They should also cover several facilitators and dates before treating volume as income.
 2. **A follow-up study** should link consenting merchants' costs and independent sales to their owners' prior wealth, to test the distributional claim directly.
 3. **Platforms and policymakers** seeking broad benefits should lower the cost of owning and operating an agent, not only the cost of paying with one.
-4. **Our proposed two-USDC trial** (Appendix C) would test one service's unit economics with independent customers.
+
+**Ongoing work.** We are currently running a simulation in which we give an AI agent €7 and see what it can do with it. The run is still in progress, so its outcome remains open.
 
 ---
 
@@ -258,8 +259,6 @@ Each archive samples blocks across successive equal-width intervals of a 43,200-
 
 Operating costs are treated as real opportunity costs with competitive input supply, so input suppliers earn no rents in the model. Household wealth evolves as $W_{i,30}=W_{i,0}+\Pi_i$, where $\Pi_i$ is the household's retained agent profit. Stakes are not bought, sold or revalued during the 30 days.
 
-## Appendix C. Data, code and the proposed experiment
+## Appendix C. Data and code
 
 All inputs were frozen on 8 December 2026, with SHA-256 digests in [`data/raw/SHA256SUMS`](../data/raw/SHA256SUMS). Sources and a data dictionary are in [`data/SOURCES.md`](../data/SOURCES.md). Running `python3 scripts/payments.py` and `python3 scripts/simulate.py` from the project folder regenerates every result table without network access. Row-level calls are in [`results/calls.csv`](../results/calls.csv), and full transaction hashes for Table 1 are in [`data/raw/receipt_examples.csv`](../data/raw/receipt_examples.csv).
-
-The proposed live test funds a dedicated purse with 2 USDC for 48 hours. It sells a CSV quality report for 0.10 USDC to independent buyers and reconciles cash and economic profit, including the owner's time. It awaits instructor approval, and no wallet has been funded. The protocol and an offline ledger rehearsal are in [`purse-experiment.md`](purse-experiment.md).
