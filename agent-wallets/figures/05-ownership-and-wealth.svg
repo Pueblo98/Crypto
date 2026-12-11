@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="460.8pt" viewBox="0 0 828 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 828 460.8 
+L 828 0 
+L 0 0 
+z
+" style="fill: #faf8f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 182.16 373.248 
+L 414 373.248 
+L 414 133.632 
+L 182.16 133.632 
+z
+" style="fill: #faf8f3"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 182.16 373.248 
+L 182.16 133.632 
+" clip-path="url(#pf1139eb696)" style="fill: none; stroke: #d6ddd6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a625b" x="182.16" y="390.125969" transform="rotate(-0 182.16 390.125969)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 295.807059 373.248 
+L 295.807059 133.632 
+" clip-path="url(#pf1139eb696)" style="fill: none; stroke: #d6ddd6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a625b" x="295.807059" y="390.125969" transform="rotate(-0 295.807059 390.125969)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 409.454118 373.248 
+L 409.454118 133.632 
+" clip-path="url(#pf1139eb696)" style="fill: none; stroke: #d6ddd6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a625b" x="409.454118" y="390.125969" transform="rotate(-0 409.454118 390.125969)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4a625b" x="175.16" y="203.818534" transform="rotate(-0 175.16 203.818534)">One agent each</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4a625b" x="175.16" y="316.314308" transform="rotate(-0 175.16 316.314308)">Top 10 own 70 agents</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 182.16 179.755268 
+L 204.908529 179.755268 
+L 204.908529 218.003831 
+L 182.16 218.003831 
+z
+" clip-path="url(#pf1139eb696)" style="fill: #146f65"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 182.16 292.251042 
+L 341.277884 292.251042 
+L 341.277884 330.499606 
+L 182.16 330.499606 
+z
+" clip-path="url(#pf1139eb696)" style="fill: #a8512f"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #146f65" x="209.454411" y="202.466737" transform="rotate(-0 209.454411 202.466737)">10.0%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a8512f" x="345.823766" y="314.962511" transform="rotate(-0 345.823766 314.962511)">70.0%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #143935" x="298.08" y="120.632" transform="rotate(-0 298.08 120.632)">Profit share of the initial top 10%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 563.04 373.248 
+L 778.32 373.248 
+L 778.32 133.632 
+L 563.04 133.632 
+z
+" style="fill: #faf8f3"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a625b" x="572.976" y="390.125969" transform="rotate(-0 572.976 390.125969)">51%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a625b" x="639.216" y="390.125969" transform="rotate(-0 639.216 390.125969)">52%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a625b" x="705.456" y="390.125969" transform="rotate(-0 705.456 390.125969)">53%</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a625b" x="771.696" y="390.125969" transform="rotate(-0 771.696 390.125969)">54%</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #143935" x="670.68" y="405.187844" transform="rotate(-0 670.68 405.187844)">Initial share 52.63% (dashed line)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="line2d_13">
+    <path d="M 681.051789 198.879549 
+L 616.729206 198.879549 
+" clip-path="url(#pc5a6d7ed2e)" style="fill: none; stroke: #146f65; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 681.051789 311.375324 
+L 707.270317 311.375324 
+" clip-path="url(#pc5a6d7ed2e)" style="fill: none; stroke: #a8512f; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 681.051789 373.248 
+L 681.051789 133.632 
+" clip-path="url(#pc5a6d7ed2e)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #4a625b"/>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #146f65" x="616.729206" y="174.130479" transform="rotate(-0 616.729206 174.130479)">51.66%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a8512f" x="707.270317" y="286.626254" transform="rotate(-0 707.270317 286.626254)">53.03%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #143935" x="670.68" y="120.632" transform="rotate(-0 670.68 120.632)">Their share of ending wealth</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m3a04ece5e8" d="M 0 4.330127 
+C 1.148363 4.330127 2.249847 3.873878 3.061862 3.061862 
+C 3.873878 2.249847 4.330127 1.148363 4.330127 0 
+C 4.330127 -1.148363 3.873878 -2.249847 3.061862 -3.061862 
+C 2.249847 -3.873878 1.148363 -4.330127 0 -4.330127 
+C -1.148363 -4.330127 -2.249847 -3.873878 -3.061862 -3.061862 
+C -3.873878 -2.249847 -4.330127 -1.148363 -4.330127 0 
+C -4.330127 1.148363 -3.873878 2.249847 -3.061862 3.061862 
+C -2.249847 3.873878 -1.148363 4.330127 0 4.330127 
+z
+" style="stroke: #146f65"/>
+    </defs>
+    <g clip-path="url(#pc5a6d7ed2e)">
+     <use xlink:href="#m3a04ece5e8" x="616.729206" y="198.879549" style="fill: #146f65; stroke: #146f65"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="ma8c5f49a40" d="M 0 4.330127 
+C 1.148363 4.330127 2.249847 3.873878 3.061862 3.061862 
+C 3.873878 2.249847 4.330127 1.148363 4.330127 0 
+C 4.330127 -1.148363 3.873878 -2.249847 3.061862 -3.061862 
+C 2.249847 -3.873878 1.148363 -4.330127 0 -4.330127 
+C -1.148363 -4.330127 -2.249847 -3.873878 -3.061862 -3.061862 
+C -3.873878 -2.249847 -4.330127 -1.148363 -4.330127 0 
+C -4.330127 1.148363 -3.873878 2.249847 -3.061862 3.061862 
+C -2.249847 3.873878 -1.148363 4.330127 0 4.330127 
+z
+" style="stroke: #a8512f"/>
+    </defs>
+    <g clip-path="url(#pc5a6d7ed2e)">
+     <use xlink:href="#ma8c5f49a40" x="707.270317" y="311.375324" style="fill: #a8512f; stroke: #a8512f"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #143935" x="45.54" y="37.7856" transform="rotate(-0 45.54 37.7856)">Who owns the agents changes who gains</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4a625b" x="46.368" y="69.12" transform="rotate(-0 46.368 69.12)">The same 100 agents serve the same customers in both ownership scenarios</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4a625b" x="46.368" y="442.368" transform="rotate(-0 46.368 442.368)">Class simulation, 300 paired runs. The initially wealthiest 10 of 100 households retain all their agent profits. Buyers and manual sellers are external.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf1139eb696">
+   <rect x="182.16" y="133.632" width="231.84" height="239.616"/>
+  </clipPath>
+  <clipPath id="pc5a6d7ed2e">
+   <rect x="563.04" y="133.632" width="215.28" height="239.616"/>
+  </clipPath>
+ </defs>
+</svg>

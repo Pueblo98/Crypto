@@ -1,0 +1,109 @@
+market,ownership,metric,mean,p05,p95
+Base case,One agent each,manual_only_jobs,1202.0433333333333,1153.95,1255.05
+Base case,One agent each,agent_jobs,2971.82,2950.0,2989.05
+Base case,One agent each,remaining_manual_jobs,57.10666666666667,37.0,77.0
+Base case,One agent each,new_jobs,1826.8833333333334,1780.95,1871.05
+Base case,One agent each,switched_jobs,1144.9366666666667,1100.0,1190.0
+Base case,One agent each,agent_revenue,118.8728,118.0,119.562
+Base case,One agent each,variable_cost,44.5773,44.25,44.835750000000004
+Base case,One agent each,fixed_cost,30.0,30.0,30.0
+Base case,One agent each,agent_profit,44.2955,43.75,44.72625
+Base case,One agent each,displaced_manual_margin,-34.3481,-35.7,-33.0
+Base case,One agent each,net_producer_gain,9.9474,8.67225,11.235999999999999
+Base case,One agent each,buyer_gain,64.0663,62.6,65.43450000000001
+Base case,One agent each,total_surplus_gain,74.0137,73.25,74.61675
+Base case,One agent each,top_profit,4.43325,4.35,4.5
+Base case,One agent each,rest_profit,39.86225,39.375,40.25
+Base case,One agent each,top_profit_share_pct,10.008410594664626,9.852452348831498,10.146645001471914
+Base case,One agent each,top_start_wealth_pct,52.63157894736842,52.63157894736842,52.63157894736842
+Base case,One agent each,top_end_wealth_pct,51.6605254475523,51.65064020157351,51.67263534961621
+Base case,Concentrated ownership,manual_only_jobs,1202.0433333333333,1153.95,1255.05
+Base case,Concentrated ownership,agent_jobs,2971.82,2950.0,2989.05
+Base case,Concentrated ownership,remaining_manual_jobs,57.10666666666667,37.0,77.0
+Base case,Concentrated ownership,new_jobs,1826.8833333333334,1780.95,1871.05
+Base case,Concentrated ownership,switched_jobs,1144.9366666666667,1100.0,1190.0
+Base case,Concentrated ownership,agent_revenue,118.8728,118.0,119.562
+Base case,Concentrated ownership,variable_cost,44.5773,44.25,44.835750000000004
+Base case,Concentrated ownership,fixed_cost,30.0,30.0,30.0
+Base case,Concentrated ownership,agent_profit,44.2955,43.75,44.72625
+Base case,Concentrated ownership,displaced_manual_margin,-34.3481,-35.7,-33.0
+Base case,Concentrated ownership,net_producer_gain,9.9474,8.67225,11.235999999999999
+Base case,Concentrated ownership,buyer_gain,64.0663,62.6,65.43450000000001
+Base case,Concentrated ownership,total_surplus_gain,74.0137,73.25,74.61675
+Base case,Concentrated ownership,top_profit,31.009166666666665,30.6,31.325
+Base case,Concentrated ownership,rest_profit,13.286333333333333,13.075,13.45
+Base case,Concentrated ownership,top_profit_share_pct,70.00528025871873,69.79638009049773,70.23682020722607
+Base case,Concentrated ownership,top_start_wealth_pct,52.63157894736842,52.63157894736842,52.63157894736842
+Base case,Concentrated ownership,top_end_wealth_pct,53.02739005599793,53.020219242053855,53.032768073971525
+Weak demand,One agent each,manual_only_jobs,300.79333333333335,274.95,325.0
+Weak demand,One agent each,agent_jobs,779.6833333333333,753.0,803.0
+Weak demand,One agent each,remaining_manual_jobs,0,0.0,0.0
+Weak demand,One agent each,new_jobs,478.89,452.0,507.05
+Weak demand,One agent each,switched_jobs,300.79333333333335,274.95,325.0
+Weak demand,One agent each,agent_revenue,31.187333333333335,30.12,32.12
+Weak demand,One agent each,variable_cost,11.69525,11.295,12.045
+Weak demand,One agent each,fixed_cost,30.0,30.0,30.0
+Weak demand,One agent each,agent_profit,-10.507916666666667,-11.175,-9.925
+Weak demand,One agent each,displaced_manual_margin,-9.0238,-9.75,-8.2485
+Weak demand,One agent each,net_producer_gain,-19.531716666666668,-20.240499999999997,-18.74775
+Weak demand,One agent each,buyer_gain,16.820633333333333,15.909,17.651
+Weak demand,One agent each,total_surplus_gain,-2.7110833333333333,-3.645,-1.895
+Weak demand,One agent each,top_profit,-1.0300833333333332,-1.35125,-0.725
+Weak demand,One agent each,rest_profit,-9.477833333333333,-10.2,-8.85
+Weak demand,One agent each,top_profit_share_pct,9.80600109520267,7.019259871484447,12.758845113726899
+Weak demand,One agent each,top_start_wealth_pct,52.63157894736842,52.63157894736842,52.63157894736842
+Weak demand,One agent each,top_end_wealth_pct,52.86976136827177,52.847862614609106,52.8951001018483
+Weak demand,Concentrated ownership,manual_only_jobs,300.79333333333335,274.95,325.0
+Weak demand,Concentrated ownership,agent_jobs,779.6833333333333,753.0,803.0
+Weak demand,Concentrated ownership,remaining_manual_jobs,0,0.0,0.0
+Weak demand,Concentrated ownership,new_jobs,478.89,452.0,507.05
+Weak demand,Concentrated ownership,switched_jobs,300.79333333333335,274.95,325.0
+Weak demand,Concentrated ownership,agent_revenue,31.187333333333335,30.12,32.12
+Weak demand,Concentrated ownership,variable_cost,11.69525,11.295,12.045
+Weak demand,Concentrated ownership,fixed_cost,30.0,30.0,30.0
+Weak demand,Concentrated ownership,agent_profit,-10.507916666666667,-11.175,-9.925
+Weak demand,Concentrated ownership,displaced_manual_margin,-9.0238,-9.75,-8.2485
+Weak demand,Concentrated ownership,net_producer_gain,-19.531716666666668,-20.240499999999997,-18.74775
+Weak demand,Concentrated ownership,buyer_gain,16.820633333333333,15.909,17.651
+Weak demand,Concentrated ownership,total_surplus_gain,-2.7110833333333333,-3.645,-1.895
+Weak demand,Concentrated ownership,top_profit,-7.329083333333333,-7.90125,-6.723749999999999
+Weak demand,Concentrated ownership,rest_profit,-3.1788333333333334,-3.6512499999999997,-2.72375
+Weak demand,Concentrated ownership,top_profit_share_pct,69.75182714889324,65.56612741781255,73.67256637168141
+Weak demand,Concentrated ownership,top_start_wealth_pct,52.63157894736842,52.63157894736842,52.63157894736842
+Weak demand,Concentrated ownership,top_end_wealth_pct,52.53638864009473,52.51450088682331,52.56223961482899
+Higher running cost,One agent each,manual_only_jobs,1202.0433333333333,1153.95,1255.05
+Higher running cost,One agent each,agent_jobs,2971.82,2950.0,2989.05
+Higher running cost,One agent each,remaining_manual_jobs,57.10666666666667,37.0,77.0
+Higher running cost,One agent each,new_jobs,1826.8833333333334,1780.95,1871.05
+Higher running cost,One agent each,switched_jobs,1144.9366666666667,1100.0,1190.0
+Higher running cost,One agent each,agent_revenue,118.8728,118.0,119.562
+Higher running cost,One agent each,variable_cost,104.0137,103.25,104.61675
+Higher running cost,One agent each,fixed_cost,30.0,30.0,30.0
+Higher running cost,One agent each,agent_profit,-15.1409,-15.25,-15.05475
+Higher running cost,One agent each,displaced_manual_margin,-34.3481,-35.7,-33.0
+Higher running cost,One agent each,net_producer_gain,-49.489,-50.79325,-48.22425
+Higher running cost,One agent each,buyer_gain,64.0663,62.6,65.43450000000001
+Higher running cost,One agent each,total_surplus_gain,14.5773,14.25,14.83575
+Higher running cost,One agent each,top_profit,-1.51335,-1.53,-1.5
+Higher running cost,One agent each,rest_profit,-13.62755,-13.725,-13.55
+Higher running cost,One agent each,top_profit_share_pct,9.995131563944486,9.914907500352363,10.086387307255592
+Higher running cost,One agent each,top_start_wealth_pct,52.63157894736842,52.63157894736842,52.63157894736842
+Higher running cost,One agent each,top_end_wealth_pct,52.97407381360805,52.97197788789033,52.97663727616496
+Higher running cost,Concentrated ownership,manual_only_jobs,1202.0433333333333,1153.95,1255.05
+Higher running cost,Concentrated ownership,agent_jobs,2971.82,2950.0,2989.05
+Higher running cost,Concentrated ownership,remaining_manual_jobs,57.10666666666667,37.0,77.0
+Higher running cost,Concentrated ownership,new_jobs,1826.8833333333334,1780.95,1871.05
+Higher running cost,Concentrated ownership,switched_jobs,1144.9366666666667,1100.0,1190.0
+Higher running cost,Concentrated ownership,agent_revenue,118.8728,118.0,119.562
+Higher running cost,Concentrated ownership,variable_cost,104.0137,103.25,104.61675
+Higher running cost,Concentrated ownership,fixed_cost,30.0,30.0,30.0
+Higher running cost,Concentrated ownership,agent_profit,-15.1409,-15.25,-15.05475
+Higher running cost,Concentrated ownership,displaced_manual_margin,-34.3481,-35.7,-33.0
+Higher running cost,Concentrated ownership,net_producer_gain,-49.489,-50.79325,-48.22425
+Higher running cost,Concentrated ownership,buyer_gain,64.0663,62.6,65.43450000000001
+Higher running cost,Concentrated ownership,total_surplus_gain,14.5773,14.25,14.83575
+Higher running cost,Concentrated ownership,top_profit,-10.598166666666666,-10.68,-10.535
+Higher running cost,Concentrated ownership,rest_profit,-4.5427333333333335,-4.585,-4.51
+Higher running cost,Concentrated ownership,top_profit_share_pct,69.99695717489594,69.86166007905139,70.11914618165326
+Higher running cost,Concentrated ownership,top_start_wealth_pct,52.63157894736842,52.63157894736842,52.63157894736842
+Higher running cost,Concentrated ownership,top_end_wealth_pct,52.49208458024743,52.49058514775459,52.493211906353764

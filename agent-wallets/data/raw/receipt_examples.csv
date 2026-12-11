@@ -1,0 +1,6 @@
+utc_minute,network,endpoint,tx_hash,amount_usd_as_displayed,reported_link
+2026-12-07T12:02Z,Base,jungbub-agent-api.onrender.com/search,0x8944dc952f832e0c230016e9df6de5dee173342dfb96b459f9d0e2a2671afbbe,0.010,seller receipt
+2026-12-07T12:02Z,Base,clawdmkt.com/api/x402/page-metadata,0x81c0b2f9034d9b4f3a6c086a3b07b9b2a0cd2cdb86c7eeef976c8d358c1d8287,0.010,seller receipt
+2026-12-07T12:02Z,Base,pubchem.kopachelli.workers.dev/v1/name/%3Aname/properties,0x6d5f0be80dd7d0be5c94867a25da224663b99afdedd489dad90f6afbe05c7a96,0.005,seller receipt
+2026-12-07T12:02Z,Base,gha-cost-checker.yuramelesh.workers.dev/v1/check,0x97475bb6b44e21b8ad8e5e41e8551ed49d5f1ac0b865f4d9d70220000e8ddeee,0.005,seller receipt
+2026-12-07T12:02Z,Base,api.balticheck.com/v1/ee/search,0x1e82512d1d0246e91c7a6a2af3d198cf87520bd006d9b2c4e8e3877e53096135,0.005,seller receipt

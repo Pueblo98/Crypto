@@ -1,0 +1,7 @@
+kind,amount,reference
+sale,0.10,fictional paid summary A
+sale,0.10,fictional paid summary B
+refund,0.10,fictional refund for B
+wallet_cost,0.04,fictional external input charges for A and B
+outside_cost,0.02,fictional owner-paid inference bill
+labor_cost,0.08,fictional imputed owner time

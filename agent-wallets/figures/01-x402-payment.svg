@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="460.8pt" viewBox="0 0 828 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 828 460.8 
+L 828 0 
+L 0 0 
+z
+" style="fill: #faf8f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 130.824 384.3072 
+L 130.824 141.0048 
+" clip-path="url(#p8415275cf8)" style="fill: none; stroke: #d6ddd6; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 421.452 384.3072 
+L 421.452 141.0048 
+" clip-path="url(#p8415275cf8)" style="fill: none; stroke: #d6ddd6; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 697.176 384.3072 
+L 697.176 141.0048 
+" clip-path="url(#p8415275cf8)" style="fill: none; stroke: #d6ddd6; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #143935" x="130.824" y="121.395062" transform="rotate(-0 130.824 121.395062)">Buyer’s wallet / client</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #143935" x="421.452" y="121.504437" transform="rotate(-0 421.452 121.504437)">Seller’s API</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #143935" x="697.176" y="121.504437" transform="rotate(-0 697.176 121.504437)">Facilitator and Base</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 132.824019 171.4176 
+Q 276.136074 171.4176 416.87665 171.4176 
+" style="fill: none; stroke: #146f65; stroke-width: 2.3; stroke-linecap: round"/>
+    <path d="M 410.47665 168.2176 
+L 416.87665 171.4176 
+L 410.47665 174.6176 
+z
+" style="fill: #146f65; stroke: #146f65; stroke-width: 2.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #146f65" x="276.138" y="161.581796" transform="rotate(-0 276.138 161.581796)">1   Request a resource</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 419.451981 218.4192 
+Q 276.139926 218.4192 135.39935 218.4192 
+" style="fill: none; stroke: #a8512f; stroke-width: 2.3; stroke-linecap: round"/>
+    <path d="M 141.79935 221.6192 
+L 135.39935 218.4192 
+L 141.79935 215.2192 
+z
+" style="fill: #a8512f; stroke: #a8512f; stroke-width: 2.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a8512f" x="276.138" y="208.583396" transform="rotate(-0 276.138 208.583396)">2   HTTP 402 with price and payee</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 132.824019 265.4208 
+Q 276.136074 265.4208 416.87665 265.4208 
+" style="fill: none; stroke: #146f65; stroke-width: 2.3; stroke-linecap: round"/>
+    <path d="M 410.47665 262.2208 
+L 416.87665 265.4208 
+L 410.47665 268.6208 
+z
+" style="fill: #146f65; stroke: #146f65; stroke-width: 2.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #146f65" x="276.138" y="255.584996" transform="rotate(-0 276.138 255.584996)">3   Retry with signed authorization</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 423.450427 290.304 
+Q 559.312889 290.304 692.603873 290.304 
+" style="fill: none; stroke: #146f65; stroke-width: 2.3; stroke-linecap: round"/>
+    <path d="M 686.203873 287.104 
+L 692.603873 290.304 
+L 686.203873 293.504 
+z
+" style="fill: #146f65; stroke: #146f65; stroke-width: 2.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #146f65" x="559.314" y="280.468196" transform="rotate(-0 559.314 280.468196)">4   Verify, then submit payment</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 695.177573 337.3056 
+Q 559.315111 337.3056 426.024127 337.3056 
+" style="fill: none; stroke: #a8512f; stroke-width: 2.3; stroke-linecap: round"/>
+    <path d="M 432.424127 340.5056 
+L 426.024127 337.3056 
+L 432.424127 334.1056 
+z
+" style="fill: #a8512f; stroke: #a8512f; stroke-width: 2.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a8512f" x="559.314" y="327.469796" transform="rotate(-0 559.314 327.469796)">5   Report settlement result</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 419.451981 378.7776 
+Q 276.139926 378.7776 135.39935 378.7776 
+" style="fill: none; stroke: #a8512f; stroke-width: 2.3; stroke-linecap: round"/>
+    <path d="M 141.79935 381.9776 
+L 135.39935 378.7776 
+L 141.79935 375.5776 
+z
+" style="fill: #a8512f; stroke: #a8512f; stroke-width: 2.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a8512f" x="276.138" y="368.941796" transform="rotate(-0 276.138 368.941796)">6   Return the resource and receipt</text>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #143935" x="45.54" y="37.7856" transform="rotate(-0 45.54 37.7856)">How an agent pays for one API result</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4a625b" x="46.368" y="69.12" transform="rotate(-0 46.368 69.12)">Illustrative x402 v2 exchange for an exact USDC payment on Base</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4a625b" x="46.368" y="442.368" transform="rotate(-0 46.368 442.368)">Source: x402 Foundation, HTTP 402, Client / Server and Exact. The facilitator can be a separate service.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8415275cf8">
+   <rect x="41.4" y="124.416" width="745.2" height="276.48"/>
+  </clipPath>
+ </defs>
+</svg>
